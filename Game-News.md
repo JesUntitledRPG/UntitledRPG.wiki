@@ -1,4 +1,4 @@
- Hi! This is a small news section for Untitled RPG Game.
+Untitled RPG News
 ------------------------------------------------------------------------------------------
 31/08/2022
 - made status effects a thing
